@@ -116,6 +116,8 @@ legend { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transfor
 .upsell-buy { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .upsell-buy .btn.sm { padding: 7px 12px; font-size: 13px; }
 .upsell-link { font-size: 12.5px; font-weight: 600; color: var(--accent-2); }
+.upsell-also { font-size: 12.5px; color: var(--muted); }
+.upsell-alt { font-size: 12.5px !important; }
 .upsell-fine { font-size: 11.5px !important; color: var(--muted) !important; }
 
 /* ── outputs ── */
