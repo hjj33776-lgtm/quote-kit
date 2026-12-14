@@ -176,6 +176,7 @@ legend { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transfor
   .doc { padding: 20px 18px; }
   .doc .sig { grid-template-columns: 1fr; }
   .doc-tools { flex-wrap: wrap; }
+  .field input, .field select, .field textarea { font-size: 16px; }
   .doc-tools .mini { flex: 1 1 100%; }
   .tabs { overflow-x: auto; }
 }
@@ -192,4 +193,6 @@ legend { font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transfor
   .doc h3 { font-size: 19pt; }
   .doc p, .doc li { font-size: 10.5pt; }
   .doc h4 { font-size: 8.5pt; }
+  .doc table, .doc .sig, .doc .big { break-inside: avoid; }
+  .doc h3, .doc h4 { break-after: avoid; }
 }
