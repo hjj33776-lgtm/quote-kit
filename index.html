@@ -125,6 +125,9 @@
           <label class="field"><span>Hours per extra revision</span>
             <input id="extraHours" type="number" min="0" step="0.5" inputmode="decimal" value="2">
           </label>
+          <label class="field"><span>Price per extra revision <span class="hint">(leave empty to quote it separately)</span></span>
+            <input id="extraPrice" type="number" min="0" step="5" inputmode="decimal" placeholder="auto">
+          </label>
           <label class="field"><span>Payment terms (days)</span>
             <select id="terms">
               <option value="7">7 days</option>
@@ -137,7 +140,11 @@
             <input id="late" type="number" min="0" max="10" step="0.5" inputmode="decimal" value="1.5">
           </label>
         </div>
-        <label class="check"><input id="killFee" type="checkbox" checked> <span>Add a kill fee: 25% of the fee if the project is cancelled after work starts</span></label>
+        <label class="check"><input id="killFee" type="checkbox"> <span>Add a kill fee: 25% of the fee (excluding costs and tax) if the client cancels after work starts <span class="hint">— optional; some countries and consumer clients limit it</span></span></label>
+        <label class="check"><input id="depositPaid" type="checkbox" checked> <span>The deposit has already been paid <span class="hint">(uncheck if you are invoicing before it arrives)</span></span></label>
+        <label class="field full" style="margin-top:12px"><span>Invoice date <span class="hint">(the invoice number and due date are built from this date — change it to reissue)</span></span>
+          <input id="invDate" type="date">
+        </label>
         <label class="check"><input id="ipOnPayment" type="checkbox" checked> <span>Copyright transfers to the client only after the final payment clears</span></label>
         <label class="check"><input id="portfolio" type="checkbox" checked> <span>Keep the right to show the work in your portfolio</span></label>
         <label class="field full" style="margin-top:14px"><span>How to pay you (invoice payment details)</span>
@@ -183,7 +190,7 @@ PayPal — your@email.com</textarea>
         <span class="mini" id="docHint">Send this with the first email, before any work starts.</span>
         <span class="grow"></span>
         <button class="btn sm" id="btnCopy" type="button">Copy text</button>
-        <button class="btn sm" id="btnPrintDoc" type="button">Print / PDF</button>
+        <button class="btn sm" id="btnPrintDoc" type="button">Print this tab</button>
       </div>
 
       <article class="doc" id="docQuote" data-doc="quote" aria-live="polite"></article>
