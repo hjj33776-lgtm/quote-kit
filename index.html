@@ -16,224 +16,345 @@
 <link rel="stylesheet" href="assets/quote.css">
 </head>
 <body>
+<a class="skip" href="#desk">Skip to the calculator</a>
 
-<header class="topbar no-print">
-  <div class="wrap topbar-in">
-    <a class="brand" href="#top" aria-label="Quote &amp; Scope">
-      <svg class="mark" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true" focusable="false">
+<header class="gnav no-print">
+  <div class="wrap gnav-in">
+    <a class="brand" href="#top" aria-label="Quote &amp; Scope — home">
+      <svg class="mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false">
         <defs><linearGradient id="qMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3F5C"/><stop offset="1" stop-color="#0B2236"/></linearGradient></defs>
         <rect width="40" height="40" rx="11" fill="url(#qMark)"/>
         <rect x=".75" y=".75" width="38.5" height="38.5" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.2"/>
         <path d="M17.6 12.2c-3.6 1.5-5.5 4.2-5.5 7.9v6.4h6.4v-6.4h-3.2c0-2 .9-3.4 2.9-4.3z" fill="#F0D7A6"/>
         <path d="M27.4 12.2c-3.6 1.5-5.5 4.2-5.5 7.9v6.4h6.4v-6.4h-3.2c0-2 .9-3.4 2.9-4.3z" fill="#F0D7A6" fill-opacity=".72"/>
       </svg>
-      <span class="brand-txt"><b>Quote &amp; Scope</b><i>price it, scope it, get paid</i></span>
+      <span class="brand-txt"><b>Quote &amp; Scope</b><i>Pickteller Labs</i></span>
     </a>
-    <span class="grow"></span>
-    <span class="pill"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.8 12.8 4v4c0 3-2 5.3-4.8 6-2.8-.7-4.8-3-4.8-6V4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Nothing leaves your browser</span>
-    <button class="btn ghost sm" id="btnHelp" type="button">How it works</button>
-    <button class="btn primary" id="btnPrintQuote" type="button">Print / PDF</button>
+    <nav class="gnav-links" aria-label="Sections">
+      <a href="#desk">Calculator</a>
+      <a href="#outputs">Documents</a>
+      <a href="#guide">How it works</a>
+    </nav>
+    <div class="gnav-tools">
+      <span class="trust"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.8 12.8 4v4c0 3-2 5.3-4.8 6-2.8-.7-4.8-3-4.8-6V4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Nothing leaves your browser</span>
+      <button class="btn ghost sm" id="btnHelp" type="button">How it works</button>
+      <button class="btn primary" id="btnPrintQuote" type="button">Print / PDF</button>
+    </div>
   </div>
 </header>
 
-<main id="top" class="wrap">
+<main id="top">
 
+  <!-- ─────────── hero ─────────── -->
   <section class="hero no-print">
-    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>For freelancers</p>
-    <h1>Quote the job in a minute.<br><span>Stop working for free.</span></h1>
-    <p>Pick a rate or a fixed price, add the boring costs, and this page turns it into a quote your client can sign, an invoice, and the three reminders that actually get you paid. Scope-creep clauses included.</p>
-    <div class="hero-badges">
-      <span><b>1</b> Numbers</span><span><b>2</b> Scope</span><span><b>3</b> Quote &amp; invoice</span>
-    </div>
-  </section>
-
-  <div class="layout">
-
-    <!-- ─────────── 입력 ─────────── -->
-    <section class="panel no-print" aria-label="Your numbers">
-      <div class="panel-head">
-        <h2>1. Your numbers</h2>
-        <div class="panel-tools">
-          <button class="btn sm ghost" id="btnSample" type="button">Fill with example</button>
-          <button class="btn sm ghost" id="btnReset" type="button">Reset</button>
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">For freelancers · 2026</p>
+        <h1>Quote the job<br>in a minute.<br><em>Get paid in full.</em></h1>
+        <p class="lede">A rate or a fixed price, the boring costs, the tax you actually charge — and this page turns it into a quote your client can sign, an invoice, and <b>the three reminders that get you paid</b>. Scope-creep clauses included.</p>
+        <ul class="hero-pills" aria-label="What this tool is">
+          <li><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.2 8.4 6.3 11.5 12.8 4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No sign-up, no account</li>
+          <li><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.2 8.4 6.3 11.5 12.8 4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Nothing sent to a server</li>
+          <li><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3.2 8.4 6.3 11.5 12.8 4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Quote · invoice · reminders</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn gold" href="#desk">Price a job</a>
+          <a class="btn glass" href="#outputs">See the documents</a>
         </div>
       </div>
 
-      <div class="grid">
-        <label class="field"><span>Project name</span>
-          <input id="project" type="text" placeholder="Brand refresh — website copy" autocomplete="off">
-        </label>
-        <label class="field"><span>Client name</span>
-          <input id="client" type="text" placeholder="Acme Studio" autocomplete="off">
-        </label>
-        <label class="field full"><span>Your name or business (goes on the quote and invoice)</span>
-          <input id="yourName" type="text" placeholder="Alex Kim · Studio Nine" autocomplete="off">
-        </label>
-        <label class="field full"><span>What the client gets — one line each</span>
-          <textarea id="scope" rows="4" placeholder="Home page copy (up to 900 words)\n3 product pages\nOne round of keywords research">- Home page copy, up to 900 words
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-window">
+          <div class="art-bar"><i></i><i></i><i></i><span>quote.pickteller.com/invoice</span></div>
+          <div class="art-body">
+            <div class="art-top">
+              <div>
+                <p class="art-kicker">Invoice</p>
+                <p class="art-client">Acme Studio</p>
+                <p class="art-meta">Brand refresh — website copy · due 14 days</p>
+              </div>
+              <span class="art-no">INV-20261215-02</span>
+            </div>
+            <div class="art-table">
+              <div class="art-row head"><span>Item</span><span>Amount</span></div>
+              <div class="art-row"><span>Copywriting · 24 h</span><b>$1,800.00</b></div>
+              <div class="art-row"><span>Costs paid on your behalf</span><b>$120.00</b></div>
+              <div class="art-row"><span>Tax · 0%</span><b>$0.00</b></div>
+            </div>
+            <div class="art-total"><span>Due now · balance after deposit</span><b>$960.00</b></div>
+            <div class="art-paid"><span>Deposit received — 50% on signature</span><b>−$960.00</b></div>
+          </div>
+        </div>
+        <div class="art-chip">
+          <i><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 16.5 9.4 11l3.6 3.6L20 7.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>
+          <span><small>Effective hourly</small><b>$80.00</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-strip">
+      <dl>
+        <div><dt>To start</dt><dd>$0<small>no plan</small></dd></div>
+        <div><dt>Your data</dt><dd>0<small>requests</small></dd></div>
+        <div><dt>Documents</dt><dd>3<small>quote · invoice · chase</small></dd></div>
+        <div><dt>Deposit default</dt><dd>50<small>%</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ─────────── workspace ─────────── -->
+  <section class="desk no-print" id="desk">
+    <div class="wrap">
+      <div class="desk-head">
+        <div>
+          <p class="desk-eyebrow">Workspace</p>
+          <h2>The desk</h2>
+          <p>Five minutes here replaces the blank page. Every number you type recalculates the quote, the invoice and the reminders at the bottom of this page.</p>
+        </div>
+        <span class="desk-badge">Draft · nothing saved</span>
+      </div>
+
+      <div class="layout">
+
+        <aside class="rail" aria-label="Steps">
+          <ul class="rail-nav">
+            <li><a href="#sec-numbers"><span>01</span><b>The numbers</b></a></li>
+            <li><a href="#sec-rate"><span>02</span><b>How you price</b></a></li>
+            <li><a href="#sec-costs"><span>03</span><b>Extras</b></a></li>
+            <li><a href="#sec-scope"><span>04</span><b>Scope guard</b></a></li>
+            <li><a href="#sec-payment"><span>05</span><b>Payment</b></a></li>
+            <li><a href="#outputs"><span>06</span><b>Documents</b></a></li>
+          </ul>
+          <div class="rail-card">
+            <h3>Deposit cover</h3>
+            <p>The share of the invoice you ask for before work starts. Below 30% is the usual reason freelancers chase money for months.</p>
+            <div class="bar"><i></i></div>
+          </div>
+        </aside>
+
+        <section class="panel inputs" aria-label="Your numbers">
+          <div class="panel-head">
+            <span class="step-no">01</span>
+            <h2>Your numbers</h2>
+            <div class="panel-tools">
+              <button class="btn sm ghost" id="btnSample" type="button">Fill with example</button>
+              <button class="btn sm ghost" id="btnReset" type="button">Reset</button>
+            </div>
+          </div>
+
+          <div class="grid" id="sec-numbers" style="margin-top:16px">
+            <label class="field"><span>Project name</span>
+              <input id="project" type="text" placeholder="Brand refresh — website copy" autocomplete="off">
+            </label>
+            <label class="field"><span>Client name</span>
+              <input id="client" type="text" placeholder="Acme Studio" autocomplete="off">
+            </label>
+            <label class="field full"><span>Your name or business <span class="hint">goes on the quote and invoice</span></span>
+              <input id="yourName" type="text" placeholder="Alex Kim · Studio Nine" autocomplete="off">
+            </label>
+            <label class="field full"><span>What the client gets — one line each</span>
+              <textarea id="scope" rows="4" placeholder="Home page copy (up to 900 words)&#10;3 product pages&#10;One round of keywords research">- Home page copy, up to 900 words
 - 3 product page drafts
 - Keyword research sheet</textarea>
-        </label>
-      </div>
+            </label>
+          </div>
 
-      <fieldset>
-        <legend>How you price</legend>
-        <div class="seg" role="group" aria-label="Pricing model">
-          <button type="button" data-mode="hourly" aria-pressed="true">Hourly</button>
-          <button type="button" data-mode="fixed" aria-pressed="false">Fixed price</button>
-        </div>
-        <div class="grid">
-          <label class="field" id="fRate"><span>Hourly rate</span>
-            <input id="rate" type="number" min="0" step="1" inputmode="decimal" value="75">
-          </label>
-          <label class="field" id="fHours"><span>Estimated hours</span>
-            <input id="hours" type="number" min="0" step="0.5" inputmode="decimal" value="24">
-          </label>
-          <label class="field hidden" id="fFixed"><span>Fixed project price</span>
-            <input id="fixedPrice" type="number" min="0" step="10" inputmode="decimal" value="1800">
-          </label>
-          <label class="field"><span>Currency</span>
-            <select id="currency">
-              <option value="USD">USD $</option>
-              <option value="EUR">EUR €</option>
-              <option value="GBP">GBP £</option>
-              <option value="CAD">CAD $</option>
-              <option value="AUD">AUD $</option>
-              <option value="KRW">KRW ₩</option>
-            </select>
-          </label>
-        </div>
-      </fieldset>
+          <fieldset id="sec-rate">
+            <legend><span class="step-no">02</span>How you price</legend>
+            <div class="seg" role="group" aria-label="Pricing model">
+              <button type="button" data-mode="hourly" aria-pressed="true">Hourly</button>
+              <button type="button" data-mode="fixed" aria-pressed="false">Fixed price</button>
+            </div>
+            <div class="grid">
+              <label class="field" id="fRate"><span>Hourly rate</span>
+                <input id="rate" type="number" min="0" step="1" inputmode="decimal" value="75">
+              </label>
+              <label class="field" id="fHours"><span>Estimated hours</span>
+                <input id="hours" type="number" min="0" step="0.5" inputmode="decimal" value="24">
+              </label>
+              <label class="field hidden" id="fFixed"><span>Fixed project price</span>
+                <input id="fixedPrice" type="number" min="0" step="10" inputmode="decimal" value="1800">
+              </label>
+              <label class="field"><span>Currency</span>
+                <select id="currency">
+                  <option value="USD">USD $</option>
+                  <option value="EUR">EUR €</option>
+                  <option value="GBP">GBP £</option>
+                  <option value="CAD">CAD $</option>
+                  <option value="AUD">AUD $</option>
+                  <option value="KRW">KRW ₩</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
 
-      <fieldset>
-        <legend>Extra costs &amp; adjustments</legend>
-        <div class="grid">
-          <label class="field"><span>Software, printing, travel you pay for</span>
-            <input id="expenses" type="number" min="0" step="10" inputmode="decimal" value="120">
-          </label>
-          <label class="field"><span>Rush fee (%)</span>
-            <input id="rush" type="number" min="0" max="100" step="5" inputmode="decimal" value="0">
-          </label>
-          <label class="field"><span>Tax / VAT / GST (%)</span>
-            <input id="tax" type="number" min="0" max="100" step="0.5" inputmode="decimal" value="0">
-          </label>
-          <label class="field"><span>Deposit up front (%)</span>
-            <input id="deposit" type="number" min="0" max="100" step="5" inputmode="decimal" value="50">
-          </label>
-        </div>
-      </fieldset>
+          <fieldset id="sec-costs">
+            <legend><span class="step-no">03</span>Extra costs &amp; adjustments</legend>
+            <div class="grid">
+              <label class="field"><span>Software, printing, travel you pay for</span>
+                <input id="expenses" type="number" min="0" step="10" inputmode="decimal" value="120">
+              </label>
+              <label class="field"><span>Rush fee (%)</span>
+                <input id="rush" type="number" min="0" max="100" step="5" inputmode="decimal" value="0">
+              </label>
+              <label class="field"><span>Tax / VAT / GST (%)</span>
+                <input id="tax" type="number" min="0" max="100" step="0.5" inputmode="decimal" value="0">
+              </label>
+              <label class="field"><span>Deposit up front (%)</span>
+                <input id="deposit" type="number" min="0" max="100" step="5" inputmode="decimal" value="50">
+              </label>
+            </div>
+          </fieldset>
 
-      <fieldset>
-        <legend>Scope guard</legend>
-        <div class="grid">
-          <label class="field"><span>Revision rounds included</span>
-            <input id="revisions" type="number" min="0" max="20" step="1" inputmode="numeric" value="2">
-          </label>
-          <label class="field"><span>Hours per extra revision</span>
-            <input id="extraHours" type="number" min="0" step="0.5" inputmode="decimal" value="2">
-          </label>
-          <label class="field"><span>Price per extra revision <span class="hint">(leave empty to quote it separately)</span></span>
-            <input id="extraPrice" type="number" min="0" step="5" inputmode="decimal" placeholder="auto">
-          </label>
-          <label class="field"><span>Payment terms (days)</span>
-            <select id="terms">
-              <option value="7">7 days</option>
-              <option value="14" selected>14 days</option>
-              <option value="30">30 days</option>
-              <option value="45">45 days</option>
-            </select>
-          </label>
-          <label class="field"><span>Late fee (% per month)</span>
-            <input id="late" type="number" min="0" max="10" step="0.5" inputmode="decimal" value="1.5">
-          </label>
-        </div>
-        <label class="check"><input id="killFee" type="checkbox"> <span>Add a kill fee: 25% of the fee (excluding costs and tax) if the client cancels after work starts <span class="hint">— optional; some countries and consumer clients limit it</span></span></label>
-        <label class="check"><input id="depositPaid" type="checkbox" checked> <span>The deposit has already been paid <span class="hint">(uncheck if you are invoicing before it arrives)</span></span></label>
-        <label class="field full" style="margin-top:12px"><span>Invoice date <span class="hint">(the invoice number and due date are built from this date — change it to reissue)</span></span>
-          <input id="invDate" type="date">
-        </label>
-        <label class="check"><input id="ipOnPayment" type="checkbox" checked> <span>Copyright transfers to the client only after the final payment clears</span></label>
-        <label class="check"><input id="portfolio" type="checkbox" checked> <span>Keep the right to show the work in your portfolio</span></label>
-        <label class="field full" style="margin-top:14px"><span>How to pay you (invoice payment details)</span>
-          <textarea id="payTo" rows="2" placeholder="Bank transfer: IBAN ... / Wise: you@email.com / PayPal: you@email.com">Bank transfer — account name, IBAN/account number
+          <fieldset id="sec-scope">
+            <legend><span class="step-no">04</span>Scope guard</legend>
+            <div class="grid">
+              <label class="field"><span>Revision rounds included</span>
+                <input id="revisions" type="number" min="0" max="20" step="1" inputmode="numeric" value="2">
+              </label>
+              <label class="field"><span>Hours per extra revision</span>
+                <input id="extraHours" type="number" min="0" step="0.5" inputmode="decimal" value="2">
+              </label>
+              <label class="field"><span>Price per extra revision <span class="hint">leave empty to quote it separately</span></span>
+                <input id="extraPrice" type="number" min="0" step="5" inputmode="decimal" placeholder="auto">
+              </label>
+              <label class="field"><span>Payment terms (days)</span>
+                <select id="terms">
+                  <option value="7">7 days</option>
+                  <option value="14" selected>14 days</option>
+                  <option value="30">30 days</option>
+                  <option value="45">45 days</option>
+                </select>
+              </label>
+            </div>
+            <label class="check"><input id="killFee" type="checkbox"> <span>Add a kill fee: 25% of the fee (excluding costs and tax) if the client cancels after work starts <span class="hint">— optional; some countries and consumer clients limit it</span></span></label>
+          </fieldset>
+
+          <fieldset id="sec-payment">
+            <legend><span class="step-no">05</span>Payment &amp; rights</legend>
+            <div class="grid">
+              <label class="field"><span>Late fee (% per month)</span>
+                <input id="late" type="number" min="0" max="10" step="0.5" inputmode="decimal" value="1.5">
+              </label>
+              <label class="field"><span>Invoice date <span class="hint">invoice number and due date are built from this date</span></span>
+                <input id="invDate" type="date">
+              </label>
+            </div>
+            <label class="check"><input id="depositPaid" type="checkbox" checked> <span>The deposit has already been paid <span class="hint">(uncheck if you are invoicing before it arrives)</span></span></label>
+            <label class="check"><input id="ipOnPayment" type="checkbox" checked> <span>Copyright transfers to the client only after the final payment clears</span></label>
+            <label class="check"><input id="portfolio" type="checkbox" checked> <span>Keep the right to show the work in your portfolio</span></label>
+            <label class="field full" style="margin-top:14px"><span>How to pay you (invoice payment details)</span>
+              <textarea id="payTo" rows="2" placeholder="Bank transfer: IBAN ... / Wise: you@email.com / PayPal: you@email.com">Bank transfer — account name, IBAN/account number
 PayPal — your@email.com</textarea>
-        </label>
-      </fieldset>
-    </section>
+            </label>
+          </fieldset>
+        </section>
 
-    <!-- ─────────── 결과 ─────────── -->
-    <aside class="panel result" aria-label="Quote summary">
-      <div class="panel-head"><h2>2. The money</h2><span class="mini" id="modeTag">Hourly</span></div>
-      <dl class="calc">
-        <div><dt>Base fee</dt><dd id="rBase">—</dd></div>
-        <div><dt>Rush fee</dt><dd id="rRush">—</dd></div>
-        <div><dt>Expenses</dt><dd id="rExp">—</dd></div>
-        <div><dt>Subtotal</dt><dd id="rSub">—</dd></div>
-        <div><dt>Tax</dt><dd id="rTax">—</dd></div>
-        <div class="total"><dt>Client pays</dt><dd id="rTotal">—</dd></div>
-        <div class="deposit"><dt>Deposit now (<span id="depPct">50</span>%)</dt><dd id="rDeposit">—</dd></div>
-        <div><dt>Balance on delivery</dt><dd id="rBalance">—</dd></div>
-      </dl>
-      <div class="notes" id="coach">
-        <p><b>Your effective hourly.</b> <span id="rEffective">—</span></p>
-        <p><b>One extra revision =</b> <span id="rExtra">—</span> (billed as new work, not an argument)</p>
-        <p><b>If they pay 30 days late =</b> <span id="rLate">—</span> in late fees</p>
+        <aside class="panel result" aria-label="Quote summary">
+          <div class="panel-head">
+            <span class="step-no" style="background:linear-gradient(160deg,var(--gold-2),var(--gold));color:#241703">Σ</span>
+            <h2>The money</h2>
+            <span class="mode-tag" id="modeTag" style="margin-left:auto">Hourly</span>
+          </div>
+
+          <div class="res-hero">
+            <span>Client pays</span>
+            <strong id="rTotal">—</strong>
+          </div>
+
+          <dl class="calc">
+            <div><dt>Base fee</dt><dd id="rBase">—</dd></div>
+            <div><dt>Rush fee</dt><dd id="rRush">—</dd></div>
+            <div><dt>Expenses</dt><dd id="rExp">—</dd></div>
+            <div><dt>Subtotal</dt><dd id="rSub">—</dd></div>
+            <div><dt>Tax</dt><dd id="rTax">—</dd></div>
+            <div class="total"><dt>Total</dt><dd id="rTotalRow">—</dd></div>
+            <div class="deposit"><dt>Deposit now (<span id="depPct">50</span>%)</dt><dd id="rDeposit">—</dd></div>
+            <div><dt>Balance on delivery</dt><dd id="rBalance">—</dd></div>
+          </dl>
+
+          <div class="depbar"><i></i></div>
+          <div class="depbar-lab"><span>Deposit</span><span>Balance</span></div>
+
+          <div class="notes" id="coach">
+            <p><b>Your effective hourly.</b> <span id="rEffective">—</span></p>
+            <p><b>One extra revision =</b> <span id="rExtra">—</span> (billed as new work, not an argument)</p>
+            <p><b>If they pay 30 days late =</b> <span id="rLate">—</span> in late fees</p>
+          </div>
+          <div class="flag warn hidden" id="flagTax"><b>Tax:</b> if you are registered for VAT/GST, the rate usually belongs on the quote. If you are not, leave it at 0 so you are not quoting a tax you do not charge.</div>
+          <div class="flag warn hidden" id="flagDeposit"><b>Deposit:</b> below 30% is the most common reason freelancers chase money for months. 50% is normal for new clients.</div>
+
+          <div class="upsell no-print">
+            <p class="upsell-k">After the quote</p>
+            <p>The quote is the easy half. The unglamorous half is the paper trail: the expense log your preparer will ask for, the set-aside number, the four quarterly dates. That is what the <b>Freelance Tax Kit 2026</b> keeps tidy — the same client money, organised once.</p>
+            <p class="upsell-buy"><a class="btn sm primary" href="https://payhip.com/b/lgdZw" target="_blank" rel="noopener">Tax Kit — $19</a> <span class="upsell-also">or on <a class="upsell-link" href="https://hjjcreative7.gumroad.com/l/freelance-tax-kit-2026" target="_blank" rel="noopener">Gumroad</a></span></p>
+            <p class="upsell-alt">All four products together: <a class="upsell-link" href="https://payhip.com/b/blkC9" target="_blank" rel="noopener">the Desk Bundle, $29</a></p>
+            <p class="upsell-fine">US federal forms (1040-ES, Schedule C). An organiser, not tax advice. This page stays free, needs no account, and nothing here is needed to use it.</p>
+          </div>
+        </aside>
       </div>
-      <div class="flag warn hidden" id="flagTax"><b>Tax:</b> if you are registered for VAT/GST, the rate usually belongs on the quote. If you are not, leave it at 0 so you are not quoting a tax you do not charge.</div>
-      <div class="flag warn hidden" id="flagDeposit"><b>Deposit:</b> below 30% is the most common reason freelancers chase money for months. 50% is normal for new clients.</div>
-
-      <div class="upsell no-print">
-        <p class="upsell-k">After the quote</p>
-        <p>The quote is the easy half. The unglamorous half is the paper trail: the expense log your preparer will ask for, the set-aside number, the four quarterly dates. That is what the <b>Freelance Tax Kit 2026</b> keeps tidy — the same client money, organised once.</p>
-        <p class="upsell-buy"><a class="btn sm primary" href="https://payhip.com/b/lgdZw" target="_blank" rel="noopener">Tax Kit — $19</a> <span class="upsell-also">or on <a class="upsell-link" href="https://hjjcreative7.gumroad.com/l/freelance-tax-kit-2026" target="_blank" rel="noopener">Gumroad</a></span></p>
-        <p class="upsell-alt">All four products together: <a class="upsell-link" href="https://payhip.com/b/blkC9" target="_blank" rel="noopener">the Desk Bundle, $29</a></p>
-        <p class="upsell-fine">US federal forms (1040-ES, Schedule C). An organiser, not tax advice. This page stays free, needs no account, and nothing here is needed to use it.</p>
-      </div>
-    </aside>
-  </div>
-
-  <!-- ─────────── 산출물 ─────────── -->
-  <section class="outputs">
-    <div class="tabs no-print" role="tablist" aria-label="Documents">
-      <button type="button" data-tab="quote" aria-selected="true">Quote</button>
-      <button type="button" data-tab="invoice" aria-selected="false">Invoice</button>
-      <button type="button" data-tab="chase" aria-selected="false">If they don't pay</button>
-    </div>
-
-    <div class="docwrap">
-      <div class="doc-tools no-print">
-        <span class="mini" id="docHint">Send this with the first email, before any work starts.</span>
-        <span class="grow"></span>
-        <button class="btn sm" id="btnCopy" type="button">Copy text</button>
-        <button class="btn sm" id="btnPrintDoc" type="button">Print this tab</button>
-      </div>
-
-      <article class="doc" id="docQuote" data-doc="quote" aria-live="polite"></article>
-      <article class="doc hidden" id="docInvoice" data-doc="invoice"></article>
-      <article class="doc hidden" id="docChase" data-doc="chase"></article>
     </div>
   </section>
 
-  <section class="panel no-print guide">
-    <h2>3. How to use it (2 minutes)</h2>
-    <ol class="steps">
-      <li><b>Put in the numbers on the left.</b> Hourly is safest when the brief is fuzzy; fixed price only when you have listed the deliverables. Either way, add the costs you pay for yourself — that is money you are fronting for the client.</li>
-      <li><b>Fill the project and client names, then read the Quote tab.</b> It says what is included, what is not, what an extra revision costs, and when the deposit is due. Send it as the email body or print it to PDF.</li>
-      <li><b>When the work is done, switch to Invoice.</b> Copy the text into an email. It already carries the deposit, the balance and the due date.</li>
-      <li><b>If the invoice goes quiet, use "If they don't pay".</b> Three reminders, each a little firmer: a nudge at 3 days late, a firm one at 14, a final notice at 30 with the next step spelled out.</li>
-    </ol>
-    <details class="acc">
-      <summary>What this page is not</summary>
-      <p>This is a writing and pricing aid, not legal advice. Contract terms differ by country and by client — a kill fee, a late-payment rate or a copyright clause may be unenforceable or capped where you or your client live (interest caps and consumer rules are the usual traps). If the money is big, have a lawyer read the wording once. Nothing here creates a lawyer–client relationship, and the page does not decide what your work is worth.</p>
-    </details>
-    <details class="acc">
-      <summary>Privacy</summary>
-      <p>Every number and name you type stays in this browser tab. There is no account, no cookie, no storage and no server call — refreshing or closing the tab loses it, so print the PDF before you go. The page makes no third-party requests at all.</p>
-    </details>
-    <details class="acc">
-      <summary>Where the defaults come from</summary>
-      <p>50% deposit, 14-day terms, two revision rounds and a 25% kill fee are common freelance practice in the US, UK and Australia — not a rule anywhere. Late-payment interest is the number most often reduced by a court, so the wording asks for your rate "or the maximum the law allows, whichever is lower".</p>
-    </details>
+  <!-- ─────────── documents ─────────── -->
+  <section class="outputs" id="outputs">
+    <div class="wrap">
+      <div class="out-head">
+        <div>
+          <p class="desk-eyebrow">Documents</p>
+          <h2>Written before you need it</h2>
+          <p>What you send, the day you finish, and the three emails when the money is late.</p>
+        </div>
+        <span class="desk-badge">Switches as you type</span>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Documents">
+        <button type="button" data-tab="quote" aria-selected="true">Quote</button>
+        <button type="button" data-tab="invoice" aria-selected="false">Invoice</button>
+        <button type="button" data-tab="chase" aria-selected="false">If they don't pay</button>
+      </div>
+
+      <div class="docwrap">
+        <div class="doc-tools">
+          <span class="mini" id="docHint">Send this with the first email, before any work starts.</span>
+          <span class="grow"></span>
+          <button class="btn sm" id="btnCopy" type="button">Copy text</button>
+          <button class="btn sm" id="btnPrintDoc" type="button">Print this tab</button>
+        </div>
+
+        <article class="doc" id="docQuote" data-doc="quote" aria-live="polite"></article>
+        <article class="doc hidden" id="docInvoice" data-doc="invoice"></article>
+        <article class="doc hidden" id="docChase" data-doc="chase"></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── guide ─────────── -->
+  <section class="wrap guide no-print" id="guide">
+    <div>
+      <p class="desk-eyebrow">How it works</p>
+      <h2>Four steps, two minutes</h2>
+      <ol class="steps">
+        <li><b>Put in the numbers on the left.</b> Hourly is safest when the brief is fuzzy; fixed price only when you have listed the deliverables. Either way, add the costs you pay for yourself — that is money you are fronting for the client.</li>
+        <li><b>Fill the project and client names, then read the Quote tab.</b> It says what is included, what is not, what an extra revision costs, and when the deposit is due. Send it as the email body or print it to PDF.</li>
+        <li><b>When the work is done, switch to Invoice.</b> Copy the text into an email. It already carries the deposit, the balance and the due date.</li>
+        <li><b>If the invoice goes quiet, use "If they don't pay".</b> Three reminders, each a little firmer: a nudge at 3 days late, a firm one at 14, a final notice at 30 with the next step spelled out.</li>
+      </ol>
+    </div>
+    <div>
+      <details class="acc">
+        <summary>What this page is not</summary>
+        <p>This is a writing and pricing aid, not legal advice. Contract terms differ by country and by client — a kill fee, a late-payment rate or a copyright clause may be unenforceable or capped where you or your client live (interest caps and consumer rules are the usual traps). If the money is big, have a lawyer read the wording once. Nothing here creates a lawyer–client relationship, and the page does not decide what your work is worth.</p>
+      </details>
+      <details class="acc">
+        <summary>Privacy</summary>
+        <p>Every number and name you type stays in this browser tab. There is no account, no cookie, no storage and no server call — refreshing or closing the tab loses it, so print the PDF before you go. The page makes no third-party requests at all.</p>
+      </details>
+      <details class="acc">
+        <summary>Where the defaults come from</summary>
+        <p>50% deposit, 14-day terms, two revision rounds and a 25% kill fee are common freelance practice in the US, UK and Australia — not a rule anywhere. Late-payment interest is the number most often reduced by a court, so the wording asks for your rate "or the maximum the law allows, whichever is lower".</p>
+      </details>
+    </div>
   </section>
 
 </main>
@@ -243,7 +364,7 @@ PayPal — your@email.com</textarea>
     <div class="foot-in">
       <div class="foot-head">
         <a class="labs" href="https://pickteller.com" target="_blank" rel="noopener">
-          <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
             <rect width="32" height="32" rx="9" fill="#ffffff" fill-opacity=".08"/>
             <path d="M10 22V10h7.2a4 4 0 0 1 0 8H13" fill="none" stroke="#F0D7A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>

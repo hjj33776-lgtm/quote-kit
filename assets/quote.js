@@ -256,6 +256,8 @@
     $('#rSub').textContent = money(c.subtotal);
     $('#rTax').textContent = money(c.tax);
     $('#rTotal').textContent = money(c.total);
+    if ($('#rTotalRow')) $('#rTotalRow').textContent = money(c.total);
+    document.documentElement.style.setProperty('--dep', Math.max(0, Math.min(100, c.depositPct)) + '%');
     $('#rDeposit').textContent = money(c.deposit);
     $('#rBalance').textContent = money(c.balance);
     $('#depPct').textContent = String(c.depositPct);
