@@ -12,19 +12,25 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://quote.pickteller.com/">
 <meta name="theme-color" content="#0f2a3f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a3f'/%3E%3Cpath d='M9 22V10h8l3 3v9z' fill='none' stroke='%23f4e9d8' stroke-width='2'/%3E%3Cpath d='M12 16h6M12 19h4' stroke='%23f4e9d8' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/quote.css">
 </head>
 <body>
 
 <header class="topbar no-print">
   <div class="wrap topbar-in">
-    <a class="brand" href="#top">
-      <span class="mark">Q</span>
-      <span><b>Quote &amp; Scope</b><i>price it, scope it, get paid</i></span>
+    <a class="brand" href="#top" aria-label="Quote &amp; Scope">
+      <svg class="mark" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="qMark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3F5C"/><stop offset="1" stop-color="#0B2236"/></linearGradient></defs>
+        <rect width="40" height="40" rx="11" fill="url(#qMark)"/>
+        <rect x=".75" y=".75" width="38.5" height="38.5" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.2"/>
+        <path d="M17.6 12.2c-3.6 1.5-5.5 4.2-5.5 7.9v6.4h6.4v-6.4h-3.2c0-2 .9-3.4 2.9-4.3z" fill="#F0D7A6"/>
+        <path d="M27.4 12.2c-3.6 1.5-5.5 4.2-5.5 7.9v6.4h6.4v-6.4h-3.2c0-2 .9-3.4 2.9-4.3z" fill="#F0D7A6" fill-opacity=".72"/>
+      </svg>
+      <span class="brand-txt"><b>Quote &amp; Scope</b><i>price it, scope it, get paid</i></span>
     </a>
     <span class="grow"></span>
-    <span class="pill">Nothing leaves your browser</span>
+    <span class="pill"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M8 1.8 12.8 4v4c0 3-2 5.3-4.8 6-2.8-.7-4.8-3-4.8-6V4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Nothing leaves your browser</span>
     <button class="btn ghost sm" id="btnHelp" type="button">How it works</button>
     <button class="btn primary" id="btnPrintQuote" type="button">Print / PDF</button>
   </div>
@@ -33,10 +39,11 @@
 <main id="top" class="wrap">
 
   <section class="hero no-print">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>For freelancers</p>
     <h1>Quote the job in a minute.<br><span>Stop working for free.</span></h1>
     <p>Pick a rate or a fixed price, add the boring costs, and this page turns it into a quote your client can sign, an invoice, and the three reminders that actually get you paid. Scope-creep clauses included.</p>
     <div class="hero-badges">
-      <span>1 · Numbers</span><span>2 · Scope</span><span>3 · Quote &amp; invoice</span>
+      <span><b>1</b> Numbers</span><span><b>2</b> Scope</span><span><b>3</b> Quote &amp; invoice</span>
     </div>
   </section>
 
@@ -229,13 +236,50 @@ PayPal — your@email.com</textarea>
     </details>
   </section>
 
-  <footer class="foot no-print">
-    <p><b>Quote &amp; Scope</b> · a free tool by <a href="https://pickteller.com" target="_blank" rel="noopener">Pickteller</a> · no sign-up, no tracking, nothing stored.</p>
-    <p class="micro">Free tools: <a href="https://tax.pickteller.com/">TaxClock — Korean year-end tax refund in numbers</a> · <a href="https://forms.pickteller.com/">1-minute form maker (Korean)</a> · <a href="https://seller.pickteller.com/">Korean seller fee calculator (Coupang · Smart Store · delivery apps)</a> · <a href="https://payout.pickteller.com/">Fee &amp; payout calculator (Gumroad · Payhip · Ko-fi · Etsy)</a><br>
-    Products: <a href="https://payhip.com/Pickteller">Payhip</a> · <a href="https://hjjcreative7.gumroad.com">Gumroad</a> · <a href="https://ko-fi.com/pickteller/shop">Ko-fi</a></p>
-    <p class="micro">Not legal or accounting advice. Check your local rules for interest caps, taxes and contract formalities.</p>
-  </footer>
 </main>
+
+<footer class="foot no-print">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-head">
+        <a class="labs" href="https://pickteller.com" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#ffffff" fill-opacity=".08"/>
+            <path d="M10 22V10h7.2a4 4 0 0 1 0 8H13" fill="none" stroke="#F0D7A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span><b>Pickteller Labs</b><i>Small tools for people who work for themselves</i></span>
+        </a>
+        <p class="foot-legal"><b>Quote &amp; Scope</b> · a free tool by Pickteller · no sign-up, no tracking, nothing stored.</p>
+      </div>
+      <nav class="pf-family" aria-label="Other free Pickteller tools">
+        <a class="pf-tool" href="https://tax.pickteller.com/">
+          <span class="pf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.4V12l3.4 2.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="pf-txt"><b>TaxClock</b><i>Korean year-end tax refund</i></span>
+        </a>
+        <a class="pf-tool" href="https://forms.pickteller.com/">
+          <span class="pf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6.4 3.6h7.2l4 4v12.8H6.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.4 12h5.2M9.4 15.4h3.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="pf-txt"><b>1-minute forms</b><i>Korean legal letters &amp; contracts</i></span>
+        </a>
+        <a class="pf-tool is-here" href="https://quote.pickteller.com/" aria-current="page">
+          <span class="pf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M9.6 6.4C7 7.6 5.6 9.8 5.6 12.4v5.2h5.2v-5.2H8.2c0-1.6.8-2.9 2.4-3.6zM18 6.4c-2.6 1.2-4 3.4-4 6v5.2h5.2v-5.2h-2.6c0-1.6.8-2.9 2.4-3.6z" fill="currentColor"/></svg></span>
+          <span class="pf-txt"><b>Quote &amp; Scope</b><i>Freelance quote &amp; invoice</i></span>
+        </a>
+        <a class="pf-tool" href="https://payout.pickteller.com/">
+          <span class="pf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 4.4v10.2M8.2 11l3.8 3.8L15.8 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 17.4h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="pf-txt"><b>Payout</b><i>Gumroad · Payhip · Ko-fi · Etsy fees</i></span>
+        </a>
+        <a class="pf-tool" href="https://seller.pickteller.com/">
+          <span class="pf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12.7 4.2h5.4a1.7 1.7 0 0 1 1.7 1.7v5.4a1.7 1.7 0 0 1-.5 1.2l-6.4 6.4a1.7 1.7 0 0 1-2.4 0l-4.8-4.8a1.7 1.7 0 0 1 0-2.4l6-6a1.7 1.7 0 0 1 1-.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="15.6" cy="8.4" r="1.3" fill="currentColor"/></svg></span>
+          <span class="pf-txt"><b>seller.</b><i>Korean marketplace fee calculator</i></span>
+        </a>
+      </nav>
+      <div class="foot-base">
+        <span>© 2026 Pickteller · Not legal or accounting advice — check your local rules for interest caps, taxes and contract formalities.</span>
+        <span>Products: <a href="https://payhip.com/Pickteller" target="_blank" rel="noopener">Payhip</a> · <a href="https://hjjcreative7.gumroad.com" target="_blank" rel="noopener">Gumroad</a> · <a href="https://ko-fi.com/pickteller/shop" target="_blank" rel="noopener">Ko-fi</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
 
 <div class="modal no-print" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-bg" id="modalBg"></div>
