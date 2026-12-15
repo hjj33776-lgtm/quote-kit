@@ -129,7 +129,7 @@ h1,h2,h3,h4,p{margin:0}
 .art-row.head{font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#8A98A4;padding:6px 0 5px}
 .art-total{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:14px}
 .art-total span{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7A8894}
-.art-total b{font-size:30px;font-weight:820;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.art-total b{font-size:30px;font-weight:800;letter-spacing:-.022em;font-variant-numeric:tabular-nums;line-height:1}
 .art-paid{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;
   background:linear-gradient(180deg,#FBF3E2,#F8EDD6);border:1px solid #EBD9B4;border-radius:10px;padding:9px 11px;font-size:10.8px;color:#6A5220}
 .art-paid b{font-size:12px;color:#4B3710}
@@ -146,7 +146,7 @@ h1,h2,h3,h4,p{margin:0}
 .hero-strip div{padding:18px 20px;border-left:1px solid rgba(255,255,255,.09)}
 .hero-strip div:first-child{border-left:0;padding-left:0}
 .hero-strip dt{font-size:10.2px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#8FA3B2}
-.hero-strip dd{margin:4px 0 0;font-size:17px;font-weight:820;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hero-strip dd{margin:4px 0 0;font-size:17px;font-weight:800;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .hero-strip dd small{font-size:11px;font-weight:700;color:#9FB2BF;margin-left:4px}
 
 /* ── workspace ── */
@@ -222,7 +222,7 @@ legend .step-no{width:22px;height:22px;border-radius:7px;font-size:10px}
 .mode-tag{font-size:10.6px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0A2131;background:var(--gold-2);border-radius:999px;padding:4px 10px}
 .res-hero{margin-top:18px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.13)}
 .res-hero span{font-size:10.4px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#9FB2BF}
-.res-hero #rTotal{display:block;font-size:clamp(34px,3.4vw,42px);font-weight:820;letter-spacing:-.045em;line-height:1.05;
+.res-hero #rTotal{display:block;font-size:clamp(34px,3.4vw,42px);font-weight:800;letter-spacing:-.022em;line-height:1.05;
   font-variant-numeric:tabular-nums;color:#fff;margin-top:7px;word-break:break-word}
 .calc{margin:14px 0 0}
 .calc > div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.075);font-size:13px}
@@ -487,3 +487,9 @@ legend .step-no{width:22px;height:22px;border-radius:7px;font-size:10px}
   .pf-family>.pf-tool:last-child:nth-child(odd){grid-column:1/-1}
   .pf-family>.pf-tool:last-child:nth-child(odd) .pf-txt{flex-direction:row;align-items:center;gap:9px;flex-wrap:wrap}
 }
+
+
+/* ── 8종 패밀리 바(고유 마크) ── */
+.pf-family{grid-template-columns:repeat(8,minmax(0,1fr))}
+.pf-mark{flex:none;display:grid;place-items:center;line-height:0;border-radius:9px;overflow:hidden}
+.pf-txt i{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10.4px;letter-spacing:0}
