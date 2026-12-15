@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA frame</title>
+<style>
+  html,body{margin:0;padding:0;background:#fff}
+  iframe{display:block;border:0;margin:0;background:#fff}
+</style>
+</head>
+<body>
+<script>
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '390', 10);
+  var h = parseInt(q.get('h') || '2300', 10);
+  var src = q.get('src') || 'https://hjj33776-lgtm.github.io/seller-fee/';
+  var f = document.createElement('iframe');
+  f.width = w; f.height = h; f.src = src; f.id = 'frame';
+  document.body.appendChild(f);
+</script>
+</body>
+</html>
