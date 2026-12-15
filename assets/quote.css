@@ -320,7 +320,7 @@ legend .step-no{width:22px;height:22px;border-radius:7px;font-size:10px}
 .labs i{font-style:normal;font-size:12.2px;color:#8B9BA9}
 .foot-legal{margin:0;font-size:12.1px;line-height:1.72;color:#93A2AF;max-width:34em;text-align:right}
 .foot-legal b{color:#fff;font-weight:750}
-.pf-family{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.pf-family{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
 .pf-tool{display:flex;flex-direction:column;align-items:flex-start;gap:11px;padding:16px;border-radius:15px;
   background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.085);text-decoration:none;color:#D7DFE6;
   transition:background .18s,border-color .18s,transform .18s}
@@ -373,7 +373,7 @@ legend .step-no{width:22px;height:22px;border-radius:7px;font-size:10px}
   .rail{display:none}
 }
 @media (max-width:1040px){
-  .pf-family{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pf-family{grid-template-columns:repeat(4,minmax(0,1fr))}
   .foot-legal{text-align:left}
   .gnav-links{display:none}
 }
@@ -481,4 +481,9 @@ legend .step-no{width:22px;height:22px;border-radius:7px;font-size:10px}
   .hero::before,.result::before{animation:none!important}
   .result::before{background-position:50% 0}
   .btn.primary{transition:none}
+}
+
+@supports (display:grid){
+  .pf-family>.pf-tool:last-child:nth-child(odd){grid-column:1/-1}
+  .pf-family>.pf-tool:last-child:nth-child(odd) .pf-txt{flex-direction:row;align-items:center;gap:9px;flex-wrap:wrap}
 }
