@@ -81,6 +81,13 @@ small,.micro,.cap,.caption{font-size:max(12px,.86em)}
   color:color-mix(in srgb,var(--pf-mate-1) 72%,#0B1118)}
 .pf-mate-note{margin:5px 0 0; font-size:12.5px; line-height:1.55; color:rgba(16,26,34,.56);
   letter-spacing:-.005em}
+/* 앱형 페이지(서식자판기)용 — 입력을 가리지 않게 한 단계 작게 */
+.pf-mate-guide--slim{margin-top:14px; padding:10px 16px 10px 10px; gap:12px; max-width:100%}
+.pf-mate-guide--slim .pf-mate-art svg{width:46px; height:46px}
+.pf-mate-guide--slim .pf-mate-name{margin-bottom:2px}
+.pf-mate-guide--slim .pf-mate-name span{display:none}
+.pf-mate-guide--slim .pf-mate-line{font-size:13.4px; line-height:1.5}
+.pf-mate-guide--slim .pf-mate-note{display:none}
 .pf-mate-guide--dark{
   background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.045));
   border-color:rgba(255,255,255,.14);
@@ -322,7 +329,7 @@ small,.micro,.cap,.caption{font-size:max(12px,.86em)}
     </g>
   </svg></div>
     <div class="pf-mate-say">
-      <p class="pf-mate-name"><b>딸깍이</b><span>안내 도우미</span></p>
+      <p class="pf-mate-name"><b>딸깍이</b><span>Guide</span></p>
       <p class="pf-mate-line">Six small steps and the <b>quote, invoice and reminders</b> write themselves.</p>
       <p class="pf-mate-note">Nothing leaves your browser — no sign-up, no server.</p>
     
@@ -333,7 +340,7 @@ small,.micro,.cap,.caption{font-size:max(12px,.86em)}
       <span class="pf-words-ico" aria-hidden="true">
         <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.2h12M4 10h8.4M4 14.8h10"/><circle cx="16" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
       </span>
-      <span class="pf-words-t"><b>쉬운 말 사전</b><i>어려운 용어 5개를 한 줄로 풀었습니다.</i></span>
+      <span class="pf-words-t"><b>Plain-words glossary</b><i>The five terms on this page, in plain words.</i></span>
       <span class="pf-words-chev" aria-hidden="true">
         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.4 8 10.4l4-4"/></svg>
       </span>
